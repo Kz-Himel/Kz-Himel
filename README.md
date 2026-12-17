@@ -5,7 +5,7 @@
 
 <!-- Typing Animation -->
 <p align="center">
-  <h2 align="center">Khayruzzaman Himel </h2>
+  <h2 align="center">Khayruzzaman Himel</h2>
 </p>
 
 <h3 align="center">Full Stack Developer | TypeScript & Nestjs </h3>
